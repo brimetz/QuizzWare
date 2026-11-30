@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tester QuizzWare</title>
+  <meta name="description" content="Rejoins le test de QuizzWare sur Android : quiz de code, « Trouve le bug » et entraînement aux entretiens techniques.">
+  <style>
+    :root {
+      --bg: #0F1221; --card: #1A1F36; --border: #2A3050; --text: #EEF0F8; --muted: #A3A9C7;
+      --accent: #7C4DFF; --accent-text: #FFFFFF; --ok: #2ECC71;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #F5F6FB; --card: #FFFFFF; --border: #DDE0EE; --text: #161A2E; --muted: #5A6080; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 40px 16px 56px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+    .lead { color: var(--muted); margin: 0 0 32px; }
+    ol { list-style: none; padding: 0; margin: 0; counter-reset: step; }
+    li {
+      counter-increment: step; position: relative;
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+      padding: 20px 20px 20px 72px; margin-bottom: 16px;
+    }
+    li::before {
+      content: counter(step); position: absolute; left: 20px; top: 20px;
+      width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--accent-text);
+      display: grid; place-items: center; font-weight: 700;
+    }
+    h2 { font-size: 1.1rem; margin: 4px 0 6px; }
+    p { margin: 0 0 12px; }
+    li p:last-child { margin-bottom: 0; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a.button {
+      display: inline-block; background: var(--accent); color: var(--accent-text); text-decoration: none;
+      font-weight: 600; padding: 12px 20px; border-radius: 14px; margin-top: 4px;
+    }
+    a.button:focus-visible { outline: 3px solid var(--ok); outline-offset: 2px; }
+    .note { border-left: 4px solid var(--accent); padding: 4px 0 4px 16px; margin: 32px 0 0; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tester QuizzWare</h1>
+    <p class="lead">Quiz de code, questions « Trouve le bug » et entraînement aux entretiens techniques. L'application est en test sur Android : merci de nous aider à la préparer avant sa sortie.</p>
+
+    <ol>
+      <li>
+        <h2>Rejoindre le groupe des testeurs</h2>
+        <p>Avec le <strong>compte Google de ton téléphone Android</strong> (celui du Play Store), clique sur « Rejoindre le groupe ».</p>
+        <a class="button" href="https://groups.google.com/g/quizzware-testeurs">Rejoindre le groupe</a>
+      </li>
+      <li>
+        <h2>Accepter l'invitation au test</h2>
+        <p>Avec le même compte, clique sur « Devenir testeur ». Si la page dit que l'app n'est pas disponible, attends quelques minutes après l'étape 1.</p>
+        <a class="button" href="https://play.google.com/apps/testing/com.quizzware.app">Devenir testeur</a>
+      </li>
+      <li>
+        <h2>Installer l'application</h2>
+        <p>Depuis ton téléphone, installe QuizzWare sur Google Play. Les mises à jour arriveront ensuite comme pour n'importe quelle application.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.quizzware.app">Ouvrir Google Play</a>
+      </li>
+      <li>
+        <h2>Garder l'app au moins 14 jours</h2>
+        <p>Google exige 14 jours de test avant la sortie publique : merci de ne pas la désinstaller ni quitter le groupe avant.</p>
+        <p class="muted">Une erreur dans une question ? Le bouton « ⚑ Signaler » est sous chaque correction.</p>
+      </li>
+    </ol>
+
+    <p class="note">Android 7.0 ou plus récent. Pas encore de version iPhone.<br>
+      Ton adresse e-mail n'est visible que par le développeur et ne sert qu'à te donner accès au test. Tu peux quitter le groupe à tout moment.
+      <a href="https://github.com/brimetz/QuizzWare/blob/main/docs/confidentialite.md">Confidentialité</a></p>
+  </main>
+</body>
+</html>
